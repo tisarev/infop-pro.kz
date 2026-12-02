@@ -103,6 +103,11 @@ h4{
   margin-bottom: 1rem;
   font-weight: 600;
 }
+h5{
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
 p {
   margin: 0 0 0.75rem 0;
 }
@@ -355,7 +360,7 @@ header address{
   padding-left: 4rem;
 }
 .hero-content .eyebrow{
-  color: var(--color-secondary);
+  color: var(--color-white);
 }
 .hero .btn{
   max-width: 240px;
@@ -767,10 +772,13 @@ a.letter:hover{
 .feedback-text{
   flex: 1 1 auto;
   min-width: 0;
+  padding-top: 20px;
 }
 .feedback-form{
   width: 560px;
   flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--br);
 }
 /* footer */
 .footer{
@@ -906,6 +914,128 @@ main{
   width: 220px;
   height: auto;
 }
+.feedback .b24-form-field-agreement a.b24-form-field-agreement-link{
+  color: var(--color-primary);
+}
+.license-product{
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--color-white);
+  border-radius: var(--br);
+  box-shadow: var(--shadow);
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  width: 100%;
+}
+.license-product__img{
+  display: flex;
+  flex-shrink: 0;
+  gap: 1rem;
+}
+.license-product a{
+    width: 100px;
+}
+.license-product img{
+  width: 100%;
+  height: auto;
+  border-radius: var(--br);
+  flex-shrink: 0;
+}
+.license-product__text{
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.cookie-banner {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: rgba(8, 27, 31, 0.98);
+    color: var(--color-white);
+    font-size: 0.875rem;
+    line-height: 1.4;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.25);
+    border-radius: var(--br);
+    max-width: 1000px;
+  }
+  .cookie-banner[hidden] {
+    display: none;
+  }
+  .cookie-banner__text {
+    margin: 0;
+  }
+  .cookie-banner__text a {
+    color: #fff;
+    text-decoration: underline;
+  }
+  .cookie-banner__btn {
+    flex: 0 0 auto;
+    padding: 0.75rem 1.5rem;
+    border: 0;
+    border-radius: var(--br);
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 0.875rem;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .cookie-banner__btn:hover {
+    background: var(--color-secondary);
+  }
+  /*Анимация появления*/
+.element-animation {
+opacity: 0;
+transform: translateY(50px);
+}
+.element-animation.element-show {
+opacity: 1;
+transition: all 1.5s;
+transform: translateY(0);
+}
+.delay2.element-show{
+    transition-delay: .2s;
+}
+.delay3.element-show{
+    transition-delay: .3s;
+}
+.delay4.element-show{
+    transition-delay: .4s;
+}
+.delay5.element-show{
+    transition-delay: .5s;
+}
+.delay6.element-show{
+    transition-delay: .6s;
+}
+.delay7.element-show{
+    transition-delay: .7s;
+}
+.delay8.element-show{
+    transition-delay: .8s;
+}
+.delay9.element-show{
+    transition-delay: .9s;
+}
+.delay10.element-show{
+    transition-delay: 1s;
+}
+.delay11.element-show{
+    transition-delay: 1.1s;
+}
+.delay12.element-show{
+    transition-delay: 1.2s;
+}
+.delay13.element-show{
+    transition-delay: 1.3s;
+}
+/*Анимация появления*/
 /* ==========================================================================
    Адаптив
    ========================================================================== */
@@ -1065,6 +1195,9 @@ main{
   .footer-content__info address{
     width: 200px;
   }
+  .feedback-text{
+    padding-top: 0px;
+  }
 }
 @media screen and (max-width: 768px){
   :root{
@@ -1089,6 +1222,20 @@ main{
   .hero-buttons {
     margin-top: 0.5rem;
     gap: 1rem;
+  }
+  .license-product{
+    flex-direction: column;
+  }
+  .license-product__img{
+    order: 2;
+  }
+  .feedback-form{
+    width: 100%;
+  }
+  .cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
   }
 }
 @media screen and (max-width: 520px){

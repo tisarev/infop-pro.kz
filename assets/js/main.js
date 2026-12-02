@@ -68,5 +68,43 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 // Слайдер на главной
 // -----------
+(function () {
+    var KEY = 'cookieConsentAccepted';
+    var banner = document.getElementById('cookieBanner');
+    var button = document.getElementById('cookieAccept');
+    if (!banner || !button) return;
 
+    var accepted = false;
+    try {
+      accepted = localStorage.getItem(KEY) === 'yes';
+    } catch (e) {}
+
+    if (!accepted) {
+      banner.hidden = false;
+    }
+
+    button.addEventListener('click', function () {
+      try {
+        localStorage.setItem(KEY, 'yes');
+      } catch (e) {}
+      banner.hidden = true;
+    });
+  })();
+
+  //---
+  function onEntry(entry) {
+  entry.forEach(change => {
+    if (change.isIntersecting) {
+     change.target.classList.add('element-show');
+    }
+  });
+}
+  let options = {
+  threshold: [0.5] };
+let observer2 = new IntersectionObserver(onEntry, options);
+let elements = document.querySelectorAll('.element-animation');
+
+for (let elm of elements) {
+  observer2.observe(elm);
+}
 });
