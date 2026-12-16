@@ -547,6 +547,14 @@ img.item-product__icon{
 .item-product p{
   font-size: 0.875rem;
 }
+.item-product i{
+  color: var(--color-text-secondary);
+  font-size: 0.7rem;
+  line-height: 1.2;
+  display: block;
+  margin-top: 0.5rem;
+  text-wrap: balance;
+}
 .list-products__link{
   display: block;
   font-weight: 600;
